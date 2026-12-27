@@ -1,0 +1,9 @@
+hostname,owner,os,last_patch_date,pending_critical,pending_total,reboot_pending,last_seen
+LT-1001,priya,Windows 11,2026-12-20,0,1,no,2026-12-27
+LT-1002,marcus,Windows 11,2026-11-10,2,6,no,2026-12-26
+LT-1003,,Windows 10,2026-09-15,1,14,yes,2026-12-01
+DK-2001,front-desk,Windows 11,2026-12-18,0,0,yes,2026-12-27
+LT-1004,sam,macOS 15,2026-12-22,0,2,no,2026-12-27
+SRV-01,it-team,Windows Server 2022,2026-12-15,0,3,no,2026-12-27
+LT-1005,lee,Windows 11,,0,0,no,2026-12-20
+LT-1006,ana,Windows 11,2026-12-21,0,1,no,2026-12-27
